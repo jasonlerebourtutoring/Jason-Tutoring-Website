@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>8-Class Bundle · Jason Lerebour Tutoring</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <!-- Font Awesome 6.5.1 with correct integrity -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon"/>
+</head>
+<body>
+  <!-- Nav -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo"><a href="index.html"><img src="images/logo.png" alt="logo"/></a></div>
+      <div class="main-menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about"><i class="fas fa-info-circle"></i> About Me</a></li>
+          <li><a href="index.html#pricing"><i class="fas fa-dollar-sign"></i> Pricing</a></li>
+          <li><a class="btn" href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="hero-heading text-xxl">8-Class Bundle</h1>
+        <p class="hero-text">$100 for eight 60-minute sessions · save vs single classes · flexible scheduling.</p>
+        <div class="hero-buttons">
+          <a href="book-class.html" class="btn">Just want one class?</a>
+          <a href="contact.html" class="btn btn-primary">Questions?</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What you get -->
+  <section class="container-sm" style="padding:2rem 1rem;">
+    <div class="card">
+      <h3>What you get</h3>
+      <ul>
+        <li>Priority scheduling</li>
+        <li>Progress tracking and weekly feedback summaries</li>
+        <li>Mix piano and chess if you like</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Booking Form (Netlify Forms) -->
+  <section class="container-sm" style="padding:2rem 1rem;">
+    <div class="card">
+      <h3>Reserve the 8-Class Bundle</h3>
+      <p class="text-sm" style="margin-bottom:1rem;">
+        Fill this out and I’ll confirm your schedule by email with payment details and your first meeting link.
+      </p>
+
+      <form name="bundle" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
+        <!-- Netlify identity -->
+        <input type="hidden" name="form-name" value="bundle"/>
+        <!-- Honeypot -->
+        <div style="display:none;"><label>Don’t fill this out: <input name="bot-field"/></label></div>
+
+        <div class="form-control">
+          <label for="name">Student Name</label>
+          <input id="name" name="name" type="text" placeholder="Jane Doe" required/>
+        </div>
+
+        <div class="form-control">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required/>
+        </div>
+
+        <div class="form-control">
+          <label for="lesson-mix">Lesson Mix</label>
+          <select id="lesson-mix" name="lesson-mix" required>
+            <option value="">Choose one…</option>
+            <option>Piano only</option>
+            <option>Chess only</option>
+            <option>Mix of Piano & Chess</option>
+          </select>
+        </div>
+
+        <div class="form-control">
+          <label for="level">Skill Level</label>
+          <select id="level" name="level">
+            <option>Beginner</option>
+            <option>Intermediate</option>
+            <option>Advanced</option>
+          </select>
+        </div>
+
+        <div class="form-control">
+          <label for="timezone">Timezone</label>
+          <input id="timezone" name="timezone" type="text" placeholder="e.g., America/Toronto"/>
+        </div>
+
+        <div class="form-control">
+          <label for="schedule">Preferred Weekly Schedule</label>
+          <textarea id="schedule" name="schedule" rows="3" placeholder="e.g., Mon & Thu 5–6pm; Sat 10–11am" required></textarea>
+        </div>
+
+        <div class="form-control">
+          <label for="start">Target Start Week</label>
+          <input id="start" name="start" type="text" placeholder="e.g., week of Sept 15"/>
+        </div>
+
+        <div class="form-control">
+          <label for="notes">Anything else?</label>
+          <textarea id="notes" name="notes" rows="4" placeholder="Goals, preferences, pieces/openings, etc."></textarea>
+        </div>
+
+        <button class="btn btn-dark btn-block" type="submit">Reserve Bundle</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer bg-black" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html"><img src="images/logo-white.png" alt="logo"/></a>
+          <p style="color:#fff; margin-top:10px;">© 2026 Jason Lerebour Tutoring — Piano & Chess</p>
+          <div class="card">
+            <h4>Contact Me</h4>
+            <p class="text-sm">Email me with any questions or to schedule a lesson:</p>
+            <ul>
+              <li><i class="fas fa-envelope"></i>
+                <a href="mailto:jason.lerebour.tutoring@gmail.com">jason.lerebour.tutoring@gmail.com</a></li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <h4>Follow</h4>
+          <ul>
+            <li><i class="fab fa-linkedin"></i>
+              <a href="https://www.linkedin.com/in/jason-lerebour-1746a4381" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><i class="fab fa-youtube"></i>
+              <a href="https://www.youtube.com/channel/UCc58ubaD7NFjaoYZrEV2HrA" target="_blank" rel="noopener">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

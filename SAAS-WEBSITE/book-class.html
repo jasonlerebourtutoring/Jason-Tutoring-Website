@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book a Class · Jason Lerebour Tutoring</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="css/style.css"/><link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon"/>
+</head>
+<body>
+  <!-- Nav -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo"><a href="index.html"><img src="images/logo.png" alt="logo"/></a></div>
+      <div class="main-menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about"><i class="fas fa-info-circle"></i> About Me</a></li>
+          <li><a href="index.html#pricing"><i class="fas fa-dollar-sign"></i> Pricing</a></li>
+          <li><a class="btn" href="/contact"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+      </div>
+      <button class="hamburger-button"><div class="hamburger-line"></div><div class="hamburger-line"></div><div class="hamburger-line"></div></button>
+      <div class="mobile-menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about"><i class="fas fa-info-circle"></i> About Me</a></li>
+          <li><a href="index.html#pricing"><i class="fas fa-dollar-sign"></i> Pricing</a></li>
+          <li><a class="btn" href="/contact"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="hero-heading text-xxl">Book a Single Online Class</h1>
+        <p class="hero-text">60-minute session in piano or chess · $15 · Zoom/Meet link sent after confirmation.</p>
+        <div class="hero-buttons">
+          <a href="/bundle" class="btn">Need multiple classes? See bundle</a>
+          <a href="/contact" class="btn btn-primary">Have questions?</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Form -->
+  <section class="container-sm" style="padding:2rem 1rem;">
+    <div class="card">
+      <h3>Request a Class</h3>
+      <p class="text-sm" style="margin-bottom:1rem;">
+        Fill this out and I’ll confirm the time by email with a meeting link.
+      </p>
+
+      <!-- Netlify Forms version (collects submissions; enable email notifications in Netlify UI) -->
+      <form name="booking" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
+        <!-- Netlify form identity -->
+        <input type="hidden" name="form-name" value="booking" />
+        <!-- Honeypot field -->
+        <div style="display:none;">
+          <label>Don’t fill this out if you’re human: <input name="bot-field" /></label>
+        </div>
+
+        <div class="form-control">
+          <label for="name">Your Name</label>
+          <input id="name" name="name" type="text" placeholder="Jane Doe" required />
+        </div>
+
+        <div class="form-control">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+        </div>
+
+        <div class="form-control">
+          <label for="lesson">Lesson Type</label>
+          <select id="lesson" name="lesson" required>
+            <option value="">Choose one…</option>
+            <option>Piano</option>
+            <option>Chess</option>
+          </select>
+        </div>
+
+        <div class="form-control">
+          <label for="level">Skill Level</label>
+          <select id="level" name="level">
+            <option>Beginner</option>
+            <option>Intermediate</option>
+            <option>Advanced</option>
+          </select>
+        </div>
+
+        <div class="form-control">
+          <label for="timezone">Timezone</label>
+          <input id="timezone" name="timezone" type="text" placeholder="e.g., America/Toronto" />
+        </div>
+
+        <div class="form-control">
+          <label for="times">Preferred Dates/Times</label>
+          <textarea id="times" name="times" rows="3" placeholder="Share 2–3 options that work for you" required></textarea>
+        </div>
+
+        <div class="form-control">
+          <label for="message">Anything else?</label>
+          <textarea id="message" name="message" rows="4" placeholder="Goals, recent pieces/openings, etc."></textarea>
+        </div>
+
+        <button class="btn btn-primary btn-block" type="submit">Send Request</button>
+      </form>
+
+      <!--
+        Prefer direct email forwarding without Netlify?
+        Use Formspree: create a form at https://formspree.io, replace ACTION_URL below with your endpoint.
+
+        <form action="https://formspree.io/f/XXXXXXXX" method="POST">
+          <input type="hidden" name="_subject" value="New booking request" />
+          <input type="text" name="name" required />
+          <input type="email" name="email" required />
+          ...
+          <button type="submit">Send</button>
+        </form>
+      -->
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer bg-black" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html"><img src="images/logo-white.png" alt="logo"/></a>
+          <p style="color:#fff; margin-top:10px;">© 2026 Jason Lerebour Tutoring — Piano & Chess</p>
+          <div class="card">
+            <h4>Contact Me</h4>
+            <p class="text-sm">Email me with any questions or to schedule a lesson:</p>
+            <ul>
+              <li><i class="fas fa-envelope"></i>
+                <a href="mailto:jason.lerebour.tutoring@gmail.com">jason.lerebour.tutoring@gmail.com</a></li>
+            </ul>
+          </div>
+        </div>
+        <div>
+          <h4>Follow</h4>
+          <ul>
+            <li><i class="fab fa-linkedin"></i>
+              <a href="https://www.linkedin.com/in/jason-lerebour-1746a4381" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><i class="fab fa-youtube"></i>
+              <a href="https://www.youtube.com/channel/UCc58ubaD7NFjaoYZrEV2HrA" target="_blank" rel="noopener">YouTube</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
